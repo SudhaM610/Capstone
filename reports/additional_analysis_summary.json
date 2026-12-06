@@ -1,0 +1,36 @@
+{
+  "clustering": {
+    "features": [
+      "monthly_recharge_inr",
+      "hours_watched_per_week",
+      "support_calls_90d"
+    ],
+    "chosen_k": 3,
+    "selection_rule": "highest silhouette among K=3, 4, 5",
+    "premium_cluster": 0,
+    "at_risk_cluster": 2,
+    "manual_subscriber": {
+      "subscriber_id": "TP_NEW_001",
+      "monthly_recharge_inr": 999,
+      "hours_watched_per_week": 34.0,
+      "support_calls_90d": 1
+    },
+    "manual_assignment_cluster": 0
+  },
+  "revenue_regression": {
+    "target": "next_cycle_recharge_inr",
+    "scope": "rows where the next-cycle amount is observed",
+    "eligible_rows": 1886,
+    "train_rows": 1508,
+    "test_rows": 378,
+    "correlated_pairs_abs_r_at_least_0_7": 9,
+    "lasso_cv_alpha": 0.35564803062231287,
+    "lasso_stability_bootstraps": 30
+  },
+  "revenue_at_risk": {
+    "test_subscribers": 480,
+    "formula": "churn_probability * monthly_recharge_inr",
+    "top_n": 15,
+    "top_15_total_expected_monthly_revenue_at_risk_inr": 9123.089211237495
+  }
+}

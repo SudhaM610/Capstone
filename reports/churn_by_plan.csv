@@ -1,0 +1,7 @@
+plan_id,plan_name,subscriber_count,churned_subscribers,churn_percent
+P01,Basic Lite,304,80,26.32
+P02,Basic,521,134,25.72
+P03,Standard,573,131,22.86
+P04,Standard HD,420,86,20.48
+P05,Premium,354,57,16.1
+P06,Premium Plus,228,26,11.4

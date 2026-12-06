@@ -1,0 +1,50 @@
+{
+  "target": "churned (April 2026)",
+  "observation_cutoff": "2026-03-31",
+  "feature_columns": [
+    "city",
+    "plan_id",
+    "tenure_months",
+    "age",
+    "payment_mode",
+    "auto_renew",
+    "add_on_count",
+    "monthly_recharge_inr",
+    "hours_watched_per_week",
+    "hd_hours_per_week",
+    "sports_hours_per_week",
+    "channels_watched",
+    "support_calls_90d",
+    "successful_recharge_count",
+    "failed_recharge_count",
+    "days_since_last_successful_recharge"
+  ],
+  "excluded_leakage_fields": [
+    "next_cycle_recharge_inr",
+    "closure_request_logged"
+  ],
+  "recharge_features": [
+    "successful_recharge_count",
+    "failed_recharge_count",
+    "days_since_last_successful_recharge"
+  ],
+  "split_sizes": {
+    "train": 1440,
+    "validation": 480,
+    "test": 480
+  },
+  "cross_validation_folds": 5,
+  "best_parameters": {
+    "classifier": "LogisticRegression",
+    "classifier__C": 0.1,
+    "classifier__class_weight": null
+  },
+  "selected_model": "LogisticRegression",
+  "explanation_kind": "absolute logistic-regression coefficient",
+  "best_train_cv_roc_auc": 0.8475328423525639,
+  "validation_threshold": 0.4002691063316976,
+  "validation_cost": 130,
+  "false_negative_cost": 2,
+  "false_positive_cost": 1,
+  "sklearn_version": "1.9.1"
+}

@@ -1,0 +1,2 @@
+test_rows,threshold,roc_auc,accuracy,precision,recall,f1,tn,fp,fn,tp,total_cost,false_negative_cost,false_positive_cost
+480,0.4002691063316976,0.8614766552496717,0.8291666666666667,0.6039603960396039,0.5922330097087378,0.5980392156862745,337,40,42,61,124,2,1

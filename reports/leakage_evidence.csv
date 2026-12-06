@@ -1,0 +1,3 @@
+field,proof,target_match_rate,included_in_model
+next_cycle_recharge_inr missing indicator,Derived after the next cycle; blank exactly when churned in generated data,1.0,False
+closure_request_logged,Logged while subscriber is leaving; generated with outcome-dependent probability,0.96875,False

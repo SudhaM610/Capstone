@@ -1,0 +1,7 @@
+column,dtype,missing_count,missing_percent
+recharge_id,str,0,0.0
+subscriber_id,str,0,0.0
+recharge_date,str,0,0.0
+amount_inr,str,0,0.0
+status,str,0,0.0
+channel,str,0,0.0

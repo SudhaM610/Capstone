@@ -1,0 +1,4 @@
+split,rows,churned,churn_rate_percent
+train,1440,308,21.39
+validation,480,103,21.46
+test,480,103,21.46

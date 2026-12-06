@@ -1,0 +1,7 @@
+plan_id,plan_name,revenue_inr,average_recharge_inr,distinct_subscribers
+P05,Premium,1471199,860.35,339
+P03,Standard,1323622,492.6,559
+P04,Standard HD,1283471,645.61,407
+P06,Premium Plus,1262398,1075.3,228
+P02,Basic,782554,326.61,493
+P01,Basic Lite,334329,224.83,298

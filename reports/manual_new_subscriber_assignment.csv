@@ -1,0 +1,2 @@
+subscriber_id,monthly_recharge_inr,hours_watched_per_week,support_calls_90d,assigned_cluster_id,assigned_segment,distance_to_assigned_centroid,assignment_method
+TP_NEW_001,999,34.0,1,0,Premium,0.6414686771002874,"nearest standardized K-means centroid, calculated by hand"

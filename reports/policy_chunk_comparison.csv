@@ -1,0 +1,3 @@
+chunk_size,chunks,supported_questions,policy_file_hit_rate,expected_fact_hit_rate,supported_fallback_rate,unsupported_questions,unsupported_fallback_rate
+200,26,12,1.0,0.6666666666666666,0.0,4,1.0
+400,14,12,1.0,0.8333333333333334,0.0,4,1.0

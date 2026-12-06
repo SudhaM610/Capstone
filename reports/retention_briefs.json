@@ -1,0 +1,257 @@
+[
+  {
+    "subscriber_id": "TP00909",
+    "priority_rank": 1,
+    "risk_probability": 0.9238514125372501,
+    "monthly_recharge_inr": 946.0,
+    "monthly_revenue_at_risk_inr": 873.9634362602386,
+    "tenure_months": 27,
+    "failed_recharges_last_six_months": 5,
+    "recommendation": "auto_renew_setup_and_grace",
+    "rationale": "High predicted churn risk and 5 failed recharges in six months meet the policy rule for an auto-renew setup call and 7-day grace.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP02346",
+    "priority_rank": 2,
+    "risk_probability": 0.9530011024469147,
+    "monthly_recharge_inr": 848.0,
+    "monthly_revenue_at_risk_inr": 808.1449348749837,
+    "tenure_months": 52,
+    "failed_recharges_last_six_months": 4,
+    "recommendation": "auto_renew_setup_and_grace",
+    "rationale": "High predicted churn risk and 4 failed recharges in six months meet the policy rule for an auto-renew setup call and 7-day grace.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP00798",
+    "priority_rank": 3,
+    "risk_probability": 0.9310106646060953,
+    "monthly_recharge_inr": 848.0,
+    "monthly_revenue_at_risk_inr": 789.4970435859688,
+    "tenure_months": 13,
+    "failed_recharges_last_six_months": 3,
+    "recommendation": "auto_renew_setup_and_grace",
+    "rationale": "High predicted churn risk and 3 failed recharges in six months meet the policy rule for an auto-renew setup call and 7-day grace.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP02228",
+    "priority_rank": 4,
+    "risk_probability": 0.6972175201328812,
+    "monthly_recharge_inr": 1097.0,
+    "monthly_revenue_at_risk_inr": 764.8476195857706,
+    "tenure_months": 22,
+    "failed_recharges_last_six_months": 1,
+    "recommendation": "loyalty_discount_15_percent_three_cycles",
+    "rationale": "High predicted churn risk and tenure of 22 months meet the policy rule for a 15% discount on the next three recharges.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP00453",
+    "priority_rank": 5,
+    "risk_probability": 0.7503706286109093,
+    "monthly_recharge_inr": 999.0,
+    "monthly_revenue_at_risk_inr": 749.6202579822984,
+    "tenure_months": 6,
+    "failed_recharges_last_six_months": 1,
+    "recommendation": "free_add_on_two_months",
+    "rationale": "High predicted churn risk and tenure below 12 months meet the policy rule for a free add-on pack for two months.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP00986",
+    "priority_rank": 6,
+    "risk_probability": 0.7196927254990075,
+    "monthly_recharge_inr": 848.0,
+    "monthly_revenue_at_risk_inr": 610.2994312231584,
+    "tenure_months": 0,
+    "failed_recharges_last_six_months": 0,
+    "recommendation": "free_add_on_two_months",
+    "rationale": "High predicted churn risk and tenure below 12 months meet the policy rule for a free add-on pack for two months.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP00437",
+    "priority_rank": 7,
+    "risk_probability": 0.9073657904166362,
+    "monthly_recharge_inr": 648.0,
+    "monthly_revenue_at_risk_inr": 587.9730321899802,
+    "tenure_months": 1,
+    "failed_recharges_last_six_months": 0,
+    "recommendation": "free_add_on_two_months",
+    "rationale": "High predicted churn risk and tenure below 12 months meet the policy rule for a free add-on pack for two months.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP01620",
+    "priority_rank": 8,
+    "risk_probability": 0.678777341644601,
+    "monthly_recharge_inr": 848.0,
+    "monthly_revenue_at_risk_inr": 575.6031857146216,
+    "tenure_months": 5,
+    "failed_recharges_last_six_months": 1,
+    "recommendation": "free_add_on_two_months",
+    "rationale": "High predicted churn risk and tenure below 12 months meet the policy rule for a free add-on pack for two months.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP00834",
+    "priority_rank": 9,
+    "risk_probability": 0.8578314964797874,
+    "monthly_recharge_inr": 599.0,
+    "monthly_revenue_at_risk_inr": 513.8410663913927,
+    "tenure_months": 10,
+    "failed_recharges_last_six_months": 2,
+    "recommendation": "free_add_on_two_months",
+    "rationale": "High predicted churn risk and tenure below 12 months meet the policy rule for a free add-on pack for two months.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP01548",
+    "priority_rank": 10,
+    "risk_probability": 0.4302805437383592,
+    "monthly_recharge_inr": 1146.0,
+    "monthly_revenue_at_risk_inr": 493.10150312415965,
+    "tenure_months": 34,
+    "failed_recharges_last_six_months": 2,
+    "recommendation": "loyalty_discount_15_percent_three_cycles",
+    "rationale": "High predicted churn risk and tenure of 34 months meet the policy rule for a 15% discount on the next three recharges.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP01015",
+    "priority_rank": 11,
+    "risk_probability": 0.4903573791179804,
+    "monthly_recharge_inr": 999.0,
+    "monthly_revenue_at_risk_inr": 489.8670217388624,
+    "tenure_months": 16,
+    "failed_recharges_last_six_months": 2,
+    "recommendation": "loyalty_discount_15_percent_three_cycles",
+    "rationale": "High predicted churn risk and tenure of 16 months meet the policy rule for a 15% discount on the next three recharges.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP00447",
+    "priority_rank": 12,
+    "risk_probability": 0.4744842735948001,
+    "monthly_recharge_inr": 999.0,
+    "monthly_revenue_at_risk_inr": 474.0097893212053,
+    "tenure_months": 1,
+    "failed_recharges_last_six_months": 0,
+    "recommendation": "free_add_on_two_months",
+    "rationale": "High predicted churn risk and tenure below 12 months meet the policy rule for a free add-on pack for two months.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP01861",
+    "priority_rank": 13,
+    "risk_probability": 0.9361691421763894,
+    "monthly_recharge_inr": 498.0,
+    "monthly_revenue_at_risk_inr": 466.2122328038419,
+    "tenure_months": 19,
+    "failed_recharges_last_six_months": 3,
+    "recommendation": "auto_renew_setup_and_grace",
+    "rationale": "High predicted churn risk and 3 failed recharges in six months meet the policy rule for an auto-renew setup call and 7-day grace.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP01102",
+    "priority_rank": 14,
+    "risk_probability": 0.4041610330415775,
+    "monthly_recharge_inr": 1146.0,
+    "monthly_revenue_at_risk_inr": 463.16854386564785,
+    "tenure_months": 21,
+    "failed_recharges_last_six_months": 1,
+    "recommendation": "loyalty_discount_15_percent_three_cycles",
+    "rationale": "High predicted churn risk and tenure of 21 months meet the policy rule for a 15% discount on the next three recharges.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  },
+  {
+    "subscriber_id": "TP02317",
+    "priority_rank": 15,
+    "risk_probability": 0.5160982302958367,
+    "monthly_recharge_inr": 897.0,
+    "monthly_revenue_at_risk_inr": 462.9401125753655,
+    "tenure_months": 34,
+    "failed_recharges_last_six_months": 2,
+    "recommendation": "loyalty_discount_15_percent_three_cycles",
+    "rationale": "High predicted churn risk and tenure of 34 months meet the policy rule for a 15% discount on the next three recharges.",
+    "checks_before_offer": [
+      "Retention desk approval is required.",
+      "Check for an offer accepted in the last 180 days.",
+      "Check for an active offer or coupon; offers cannot be combined.",
+      "Log subscriber ID, offer type, and reason."
+    ]
+  }
+]
